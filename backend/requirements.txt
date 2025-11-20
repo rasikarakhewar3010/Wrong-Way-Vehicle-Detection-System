@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+norfair
+flask
+flask-cors
+numpy
